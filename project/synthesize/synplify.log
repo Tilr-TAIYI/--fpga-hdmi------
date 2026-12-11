@@ -1,0 +1,102 @@
+
+Inputs and Outputs :
++-------------------------------------------------------------+
+| Type       | File Name                                     
++-------------------------------------------------------------+
+| Input      | E:/123456/project/project.fdc                 
+|            | E:/123456/project/source/hdmi_color.v         
+|            | E:/123456/project/source/iic_dri.v            
+|            | E:/123456/project/source/ms72xx_ctl.v         
+|            | E:/123456/project/source/ms7210_ctl.v         
+|            | E:/123456/project/source/pattern_vg.v         
+|            | E:/123456/project/source/sync_time.v          
+| Output     | E:/123456/project/synthesize/snr.db           
+|            | E:/123456/project/synthesize/synplify.log     
++-------------------------------------------------------------+
+
+
+Flow Command: synthesize -include_path {E:/123456/project} -selected_syn_tool_opt 1 -top_module hdmi_color
+
+Inputs and Outputs :
++----------------------------------------------------------------+
+| Type       | File Name                                        
++----------------------------------------------------------------+
+| Input      | E:/123456/project/project.fdc                    
+|            | E:/123456/project/source/hdmi_color.v            
+|            | E:/123456/project/source/iic_dri.v               
+|            | E:/123456/project/source/ms72xx_ctl.v            
+|            | E:/123456/project/source/ms7210_ctl.v            
+|            | E:/123456/project/source/pattern_vg.v            
+|            | E:/123456/project/source/sync_time.v             
+|            | E:/123456/project/ipcore/PLL/PLL.idf             
+|            | E:/123456/project/ipcore/pix_PLL/pix_PLL.idf     
+|            | E:/123456/project/ipcore/pix_pll/pix_pll.idf     
+| Output     | E:/123456/project/synthesize/snr.db              
+|            | E:/123456/project/synthesize/synplify.log        
++----------------------------------------------------------------+
+
+
+Flow Command: synthesize -include_path {E:/123456/project} -selected_syn_tool_opt 1 -top_module hdmi_color
+
+Inputs and Outputs :
++----------------------------------------------------------------+
+| Type       | File Name                                        
++----------------------------------------------------------------+
+| Input      | E:/123456/project/project.fdc                    
+|            | E:/123456/project/source/hdmi_color.v            
+|            | E:/123456/project/source/iic_dri.v               
+|            | E:/123456/project/source/ms72xx_ctl.v            
+|            | E:/123456/project/source/ms7210_ctl.v            
+|            | E:/123456/project/source/pattern_vg.v            
+|            | E:/123456/project/source/sync_time.v             
+|            | E:/123456/project/ipcore/PLL/PLL.idf             
+|            | E:/123456/project/ipcore/pix_PLL/pix_PLL.idf     
+|            | E:/123456/project/ipcore/pix_pll/pix_pll.idf     
+| Output     | E:/123456/project/synthesize/snr.db              
+|            | E:/123456/project/synthesize/synplify.log        
++----------------------------------------------------------------+
+
+
+Flow Command: synthesize -include_path {E:/123456/project} -selected_syn_tool_opt 1 -top_module hdmi_color
+
+Inputs and Outputs :
++----------------------------------------------------------------+
+| Type       | File Name                                        
++----------------------------------------------------------------+
+| Input      | E:/123456/project/project.fdc                    
+|            | E:/123456/project/source/hdmi_color.v            
+|            | E:/123456/project/source/iic_dri.v               
+|            | E:/123456/project/source/ms72xx_ctl.v            
+|            | E:/123456/project/source/ms7210_ctl.v            
+|            | E:/123456/project/source/pattern_vg.v            
+|            | E:/123456/project/source/sync_time.v             
+|            | E:/123456/project/ipcore/PLL/PLL.idf             
+|            | E:/123456/project/ipcore/pix_PLL/pix_PLL.idf     
+|            | E:/123456/project/ipcore/pix_pll/pix_pll.idf     
+| Output     | E:/123456/project/synthesize/snr.db              
+|            | E:/123456/project/synthesize/synplify.log        
++----------------------------------------------------------------+
+
+
+Flow Command: synthesize -include_path {E:/123456/project} -selected_syn_tool_opt 1 -top_module hdmi_color
+
+Inputs and Outputs :
++----------------------------------------------------------------+
+| Type       | File Name                                        
++----------------------------------------------------------------+
+| Input      | E:/123456/project/project.fdc                    
+|            | E:/123456/project/source/hdmi_color.v            
+|            | E:/123456/project/source/iic_dri.v               
+|            | E:/123456/project/source/ms72xx_ctl.v            
+|            | E:/123456/project/source/ms7210_ctl.v            
+|            | E:/123456/project/source/pattern_vg.v            
+|            | E:/123456/project/source/sync_time.v             
+|            | E:/123456/project/ipcore/PLL/PLL.idf             
+|            | E:/123456/project/ipcore/pix_PLL/pix_PLL.idf     
+|            | E:/123456/project/ipcore/pix_pll/pix_pll.idf     
+| Output     | E:/123456/project/synthesize/snr.db              
+|            | E:/123456/project/synthesize/synplify.log        
++----------------------------------------------------------------+
+
+
+Flow Command: synthesize -include_path {E:/123456/project} -selected_syn_tool_opt 1 -top_module hdmi_color

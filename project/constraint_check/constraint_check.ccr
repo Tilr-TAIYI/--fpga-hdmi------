@@ -1,0 +1,108 @@
+##### Written on 2026/12/11 21:53:57 ###############################
+
+
+##### INFO ##################################################
+
+Current device : 
+	PG2L100H-6FBG676
+
+Top Module : 
+	hdmi_color
+
+Constraint File(s) : 
+	E:/123456/project/project.fdc
+
+##### SUMMARY ######################################################
+
+Found 0 error(s), 22 critical warning(s), 0 warning(s), out of 238 constraint(s)
+
+
+Inapplicable constraints(except overwritten constraints):
+********************************************
+
+define_attribute {p:b_out[7]} {PAP_IO_LOC} {T22}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 6)] | Port b_out[7] has been placed at location T22, whose type is share pin.
+
+define_attribute {p:b_out[6]} {PAP_IO_LOC} {R22}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 13)] | Port b_out[6] has been placed at location R22, whose type is share pin.
+
+define_attribute {p:b_out[5]} {PAP_IO_LOC} {N18}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 20)] | Port b_out[5] has been placed at location N18, whose type is share pin.
+
+define_attribute {p:b_out[0]} {PAP_IO_LOC} {P19}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 55)] | Port b_out[0] has been placed at location P19, whose type is share pin.
+
+define_attribute {p:g_out[6]} {PAP_IO_LOC} {N23}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 69)] | Port g_out[6] has been placed at location N23, whose type is share pin.
+
+define_attribute {p:g_out[5]} {PAP_IO_LOC} {N24}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 76)] | Port g_out[5] has been placed at location N24, whose type is share pin.
+
+define_attribute {p:g_out[4]} {PAP_IO_LOC} {P23}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 83)] | Port g_out[4] has been placed at location P23, whose type is share pin.
+
+define_attribute {p:g_out[3]} {PAP_IO_LOC} {P24}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 90)] | Port g_out[3] has been placed at location P24, whose type is share pin.
+
+define_attribute {p:g_out[2]} {PAP_IO_LOC} {R25}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 97)] | Port g_out[2] has been placed at location R25, whose type is share pin.
+
+define_attribute {p:g_out[1]} {PAP_IO_LOC} {P25}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 104)] | Port g_out[1] has been placed at location P25, whose type is share pin.
+
+define_attribute {p:g_out[0]} {PAP_IO_LOC} {T25}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 111)] | Port g_out[0] has been placed at location T25, whose type is share pin.
+
+define_attribute {p:r_out[7]} {PAP_IO_LOC} {P16}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 118)] | Port r_out[7] has been placed at location P16, whose type is share pin.
+
+define_attribute {p:r_out[6]} {PAP_IO_LOC} {K25}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 125)] | Port r_out[6] has been placed at location K25, whose type is share pin.
+
+define_attribute {p:r_out[5]} {PAP_IO_LOC} {K26}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 132)] | Port r_out[5] has been placed at location K26, whose type is share pin.
+
+define_attribute {p:r_out[4]} {PAP_IO_LOC} {L25}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 139)] | Port r_out[4] has been placed at location L25, whose type is share pin.
+
+define_attribute {p:hd_sda} {PAP_IO_LOC} {K23}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 174)] | Port hd_sda has been placed at location K23, whose type is share pin.
+
+define_attribute {p:de_out} {PAP_IO_LOC} {N19}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 181)] | Port de_out has been placed at location N19, whose type is share pin.
+
+define_attribute {p:hd_scl} {PAP_IO_LOC} {K22}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 188)] | Port hd_scl has been placed at location K22, whose type is share pin.
+
+define_attribute {p:hs_out} {PAP_IO_LOC} {R20}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 195)] | Port hs_out has been placed at location R20, whose type is share pin.
+
+define_attribute {p:rstn_out} {PAP_IO_LOC} {G25}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 216)] | Port rstn_out has been placed at location G25, whose type is share pin.
+
+define_attribute {p:vs_out} {PAP_IO_LOC} {R21}
+	C: ConstraintEditor-2002: [E:/123456/project/project.fdc(line number: 223)] | Port vs_out has been placed at location R21, whose type is share pin.
+
+
+Constraints with issues:
+********************************************
+
+create_generated_clock -name pix_clk_78p25m -source [get_ports sys_clk] [get_pins u_cfg_pll/clkout0] -master_clock [get_clocks sym_clk_27m] -multiply_by 11 -divide_by 4
+	C: SDC-2011: Multiple clocks is defined on one object, the clock 'cfg_clk_10m' will be deleted.
+
+get_clocks cfg_clk_10m
+	C: SDC-2017: Nothing implicitly matched 'cfg_clk_10m'.
+
+
+Issues without commands:
+********************************************
+
+
+Unconstrained ports:
+********************************************
+
+
+Constraints with matching wildcard expressions:
+********************************************
+
+

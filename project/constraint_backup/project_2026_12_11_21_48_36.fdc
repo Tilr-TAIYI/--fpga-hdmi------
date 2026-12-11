@@ -1,0 +1,4 @@
+create_clock -name {sym_clk_27m} [get_ports {sys_clk}] -period {37.037} -waveform {0.000 18.518}
+create_generated_clock -name {cfg_clk_10m} -source [get_ports {sys_clk}] [get_pins {u_cfg_pll/clkout0}] -master_clock [get_clocks {sym_clk_27m}] -multiply_by {1} -duty_cycle {50.000}
+create_generated_clock -name {pix_clk_78p25m} -source [get_ports {sys_clk}] [get_pins {u_cfg_pll/clkout0}] -master_clock [get_clocks {sym_clk_27m}] -multiply_by {11} -divide_by {4}
+set_clock_groups -asynchronous -group [get_clocks {sym_clk_27m}] -group [get_clocks {cfg_clk_10m}] -group [get_clocks {pix_clk_78p25m}]
