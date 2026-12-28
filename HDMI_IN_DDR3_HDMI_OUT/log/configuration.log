@@ -1,0 +1,705 @@
+[Info] [2026-9-24 21:50:56] /***************************Start Configuration***************************/
+[Info] [2026-9-24 21:50:56] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-9-24 21:50:56] Version: 146967
+[Info] [2026-9-24 21:50:57] Current Path: D:/PDS_2022.2-SP6.4/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/5_12_HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-9-24 21:50:57] PDS Dir Path: D:/PDS_2022.2-SP6.4/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/5_12_HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-9-24 21:51:01] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-9-24 21:51:01] Client Local host name:Hist
+[Debug] [2026-9-24 21:51:01] Client Local Address:169.254.44.36
+[Debug] [2026-9-24 21:51:01] Client Local Address:192.168.187.1
+[Debug] [2026-9-24 21:51:01] Client Local Address:10.250.54.6
+[Debug] [2026-9-24 21:51:01] Client Local Address:172.19.64.1
+[Debug] [2026-9-24 21:51:01] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-9-24 21:51:01] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-9-24 21:51:04] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-9-24 21:51:04] Finish.
+[Info] [2026-9-24 21:51:04] Connect server succeeded
+[Debug] [2026-9-24 21:51:04] Send RPC:1
+[Debug] [2026-9-24 21:51:04] Send cmd [check version information:40004] OK
+[Debug] [2026-9-24 21:51:04] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-9-24 21:51:07] Send RPC:2
+[Debug] [2026-9-24 21:51:07] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-9-24 21:51:07] Begin to send initialize chain cmd...
+[Debug] [2026-9-24 21:51:07] Send RPC:3
+[Debug] [2026-9-24 21:51:07] Send cmd [Open config cable:20001] OK
+[Debug] [2026-9-24 21:51:07] End to send initialize chain cmd.
+[Debug] [2026-9-24 21:51:07] COMMAND[check version information] execute successfully, takes 2.9 secs.
+[Debug] [2026-9-24 21:51:07] Log::Print : COMMAND[check version information] execute successfully, takes 2.9 secs.
+[Debug] [2026-9-24 21:51:09] COMMAND[get_cable_paras] execute successfully, takes 1.8 secs.
+[Debug] [2026-9-24 21:51:09] Log::Print : The cable List : 
+
+[Debug] [2026-9-24 21:51:09] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.8 secs.
+[Error] [2026-9-24 21:51:09] fail to exec Open config cable cmd...
+[Error] [2026-9-24 21:51:09] MsgOut: JtagServer-0306: No devices detected while scanning the JTAG chain, failed detecting JTAG device chain.
+[Warn] [2026-9-24 21:51:09] MsgOut: Please check the device power, cable connection situation and whether put the chip in the right way or not.
+   If these do not work, try to restart the software.
+[Error] [2026-9-24 21:51:09] MsgOut: Configuration-0008: The command 'Open config cable' execute fail.
+[Debug] [2026-9-24 21:51:28] Begin to send initialize chain cmd...
+[Debug] [2026-9-24 21:51:28] Send RPC:4
+[Debug] [2026-9-24 21:51:28] Send cmd [Open config cable:20001] OK
+[Debug] [2026-9-24 21:51:28] End to send initialize chain cmd.
+[Error] [2026-9-24 21:51:28] fail to exec Open config cable cmd...
+[Error] [2026-9-24 21:51:28] MsgOut: JtagServer-0306: No devices detected while scanning the JTAG chain, failed detecting JTAG device chain.
+[Warn] [2026-9-24 21:51:28] MsgOut: Please check the device power, cable connection situation and whether put the chip in the right way or not.
+   If these do not work, try to restart the software.
+[Error] [2026-9-24 21:51:28] MsgOut: Configuration-0008: The command 'Open config cable' execute fail.
+[Info] [2026-9-24 21:51:31] /***************************End Configration***************************/
+[Info] [2026-9-24 21:51:32] /***************************Start Configuration***************************/
+[Info] [2026-9-24 21:51:32] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-9-24 21:51:32] Version: 146967
+[Info] [2026-9-24 21:51:33] Current Path: D:/PDS_2022.2-SP6.4/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/5_12_HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-9-24 21:51:33] PDS Dir Path: D:/PDS_2022.2-SP6.4/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/5_12_HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-9-24 21:51:37] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-9-24 21:51:37] Client Local host name:Hist
+[Debug] [2026-9-24 21:51:37] Client Local Address:169.254.44.36
+[Debug] [2026-9-24 21:51:37] Client Local Address:192.168.187.1
+[Debug] [2026-9-24 21:51:37] Client Local Address:10.250.54.6
+[Debug] [2026-9-24 21:51:37] Client Local Address:172.19.64.1
+[Debug] [2026-9-24 21:51:37] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-9-24 21:51:37] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-9-24 21:51:38] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-9-24 21:51:38] Finish.
+[Info] [2026-9-24 21:51:38] Connect server succeeded
+[Debug] [2026-9-24 21:51:38] Send RPC:1
+[Debug] [2026-9-24 21:51:38] Send cmd [check version information:40004] OK
+[Debug] [2026-9-24 21:51:38] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-9-24 21:51:39] Send RPC:2
+[Debug] [2026-9-24 21:51:39] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-9-24 21:51:39] Begin to send initialize chain cmd...
+[Debug] [2026-9-24 21:51:39] Send RPC:3
+[Debug] [2026-9-24 21:51:39] Send cmd [Open config cable:20001] OK
+[Debug] [2026-9-24 21:51:39] End to send initialize chain cmd.
+[Debug] [2026-9-24 21:51:39] COMMAND[check version information] execute successfully, takes 1.0 secs.
+[Debug] [2026-9-24 21:51:39] Log::Print : COMMAND[check version information] execute successfully, takes 1.0 secs.
+[Debug] [2026-9-24 21:51:41] COMMAND[get_cable_paras] execute successfully, takes 2.0 secs.
+[Debug] [2026-9-24 21:51:41] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-9-24 21:51:41] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 2.0 secs.
+[Debug] [2026-9-24 21:51:41] begin the exec of open cable cmd...
+[Debug] [2026-9-24 21:51:41] Begin to deal with chain from server...
+[Debug] [2026-9-24 21:51:41] Begin to set user chain...
+[Debug] [2026-9-24 21:51:41] End to set user chain.
+[Debug] [2026-9-24 21:51:41] Begin to update graphic item and tree item ...
+[Debug] [2026-9-24 21:51:41] End to update graphic item and tree item ...
+[Debug] [2026-9-24 21:51:41] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-9-24 21:51:41] Log::Print : PG2L100H
+[Debug] [2026-9-24 21:51:41] Log::Print : This device configure situation (done bit): 1
+[Info] [2026-9-24 21:51:44] set OpenLastPath: D:/PDS_2022.2-SP6.4/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/4_12_HDMI_IN_DDR3_HDMI_OUT/5_12_HDMI_IN_DDR3_HDMI_OUT/generate_bitstream/HDMI_IN_DDR3_HDMI_OUT_top.sbit
+[Debug] [2026-9-24 21:51:44] begin to get device info from CFG file...
+[Debug] [2026-9-24 21:51:44] end to get device info from CFG file...
+[Debug] [2026-9-24 21:51:44] Begin to update graphic item and tree item ...
+[Debug] [2026-9-24 21:51:44] End to update graphic item and tree item ...
+[Debug] [2026-9-24 21:51:44] Begin to update graphic item and tree item ...
+[Debug] [2026-9-24 21:51:44] End to update graphic item and tree item ...
+[Debug] [2026-9-24 21:51:44] End to deal wiht chain from server.
+[Debug] [2026-9-24 21:51:44] end the exec of open cable cmd.
+[Debug] [2026-9-24 21:51:44] COMMAND[Open config cable] execute successfully, takes 5.2 secs.
+[Debug] [2026-9-24 21:51:44] Log::Print : COMMAND[Open config cable] execute successfully, takes 5.2 secs.
+[Debug] [2026-9-24 21:51:47] Begin to send programming cmd...
+[Debug] [2026-9-24 21:51:47] Send RPC:4
+[Debug] [2026-9-24 21:51:47] Begin to send program data.
+[Debug] [2026-9-24 21:51:47] End to send program data.
+[Debug] [2026-9-24 21:51:47] Send cmd [Program:20002] OK
+[Debug] [2026-9-24 21:51:47] The value of Progress is 6
+[Debug] [2026-9-24 21:51:47] The value of Progress is 10
+[Debug] [2026-9-24 21:51:47] The value of Progress is 15
+[Debug] [2026-9-24 21:51:48] The value of Progress is 20
+[Debug] [2026-9-24 21:51:48] The value of Progress is 25
+[Debug] [2026-9-24 21:51:48] The value of Progress is 30
+[Debug] [2026-9-24 21:51:48] The value of Progress is 35
+[Debug] [2026-9-24 21:51:48] The value of Progress is 40
+[Debug] [2026-9-24 21:51:48] The value of Progress is 45
+[Debug] [2026-9-24 21:51:49] The value of Progress is 50
+[Debug] [2026-9-24 21:51:49] The value of Progress is 55
+[Debug] [2026-9-24 21:51:49] The value of Progress is 60
+[Debug] [2026-9-24 21:51:49] The value of Progress is 65
+[Debug] [2026-9-24 21:51:49] The value of Progress is 70
+[Debug] [2026-9-24 21:51:49] The value of Progress is 75
+[Debug] [2026-9-24 21:51:50] The value of Progress is 80
+[Debug] [2026-9-24 21:51:50] The value of Progress is 85
+[Debug] [2026-9-24 21:51:50] The value of Progress is 90
+[Debug] [2026-9-24 21:51:50] The value of Progress is 95
+[Debug] [2026-9-24 21:51:50] The value of Progress is 100
+[Debug] [2026-9-24 21:51:50] COMMAND[Program] execute successfully, takes 3.6 secs.
+[Debug] [2026-9-24 21:51:50] End to send programming cmd.
+[Debug] [2026-9-24 21:51:50] Log::Print : The done bit is 1
+[Debug] [2026-9-24 21:51:50] Log::Print : COMMAND[Program] execute successfully, takes 3.6 secs.
+[Debug] [2026-9-24 21:53:17] Begin to send programming cmd...
+[Debug] [2026-9-24 21:53:17] Send RPC:5
+[Debug] [2026-9-24 21:53:17] Begin to send program data.
+[Debug] [2026-9-24 21:53:17] End to send program data.
+[Debug] [2026-9-24 21:53:17] Send cmd [Program:20002] OK
+[Debug] [2026-9-24 21:53:17] The value of Progress is 6
+[Debug] [2026-9-24 21:53:17] The value of Progress is 10
+[Debug] [2026-9-24 21:53:17] The value of Progress is 15
+[Debug] [2026-9-24 21:53:17] The value of Progress is 20
+[Debug] [2026-9-24 21:53:18] The value of Progress is 25
+[Debug] [2026-9-24 21:53:18] The value of Progress is 30
+[Debug] [2026-9-24 21:53:18] The value of Progress is 35
+[Debug] [2026-9-24 21:53:18] The value of Progress is 40
+[Debug] [2026-9-24 21:53:18] The value of Progress is 45
+[Debug] [2026-9-24 21:53:18] The value of Progress is 50
+[Debug] [2026-9-24 21:53:19] The value of Progress is 55
+[Debug] [2026-9-24 21:53:19] The value of Progress is 60
+[Debug] [2026-9-24 21:53:19] The value of Progress is 65
+[Debug] [2026-9-24 21:53:19] The value of Progress is 70
+[Debug] [2026-9-24 21:53:19] The value of Progress is 75
+[Debug] [2026-9-24 21:53:19] The value of Progress is 80
+[Debug] [2026-9-24 21:53:19] The value of Progress is 85
+[Debug] [2026-9-24 21:53:20] The value of Progress is 90
+[Debug] [2026-9-24 21:53:20] The value of Progress is 95
+[Debug] [2026-9-24 21:53:20] The value of Progress is 100
+[Debug] [2026-9-24 21:53:20] COMMAND[Program] execute successfully, takes 3.7 secs.
+[Debug] [2026-9-24 21:53:20] End to send programming cmd.
+[Debug] [2026-9-24 21:53:20] Log::Print : The done bit is 1
+[Debug] [2026-9-24 21:53:20] Log::Print : COMMAND[Program] execute successfully, takes 3.7 secs.
+[Info] [2026-9-24 21:55:32] /***************************End Configration***************************/
+[Info] [2026-12-9 10:21:59] /***************************Start Configuration***************************/
+[Info] [2026-12-9 10:21:59] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 10:21:59] Version: 146967
+[Info] [2026-12-9 10:22:00] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 10:22:00] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 10:22:02] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-9 10:22:02] Client Local host name:SUNNY
+[Debug] [2026-12-9 10:22:02] Client Local Address:10.250.128.48
+[Debug] [2026-12-9 10:22:02] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-9 10:22:02] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-9 10:22:02] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-9 10:22:02] Finish.
+[Info] [2026-12-9 10:22:02] Connect server succeeded
+[Debug] [2026-12-9 10:22:02] Send RPC:1
+[Debug] [2026-12-9 10:22:02] Send cmd [check version information:40004] OK
+[Debug] [2026-12-9 10:22:02] Send RPC:2
+[Debug] [2026-12-9 10:22:02] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-9 10:22:02] Begin to send initialize chain cmd...
+[Debug] [2026-12-9 10:22:02] Send RPC:3
+[Debug] [2026-12-9 10:22:02] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-9 10:22:02] End to send initialize chain cmd.
+[Debug] [2026-12-9 10:22:02] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-12-9 10:22:02] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-9 10:22:02] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-12-9 10:22:04] COMMAND[get_cable_paras] execute successfully, takes 1.7 secs.
+[Debug] [2026-12-9 10:22:04] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-9 10:22:04] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.7 secs.
+[Debug] [2026-12-9 10:22:04] begin the exec of open cable cmd...
+[Debug] [2026-12-9 10:22:04] Begin to deal with chain from server...
+[Debug] [2026-12-9 10:22:04] Begin to set user chain...
+[Debug] [2026-12-9 10:22:04] End to set user chain.
+[Debug] [2026-12-9 10:22:04] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 10:22:04] End to update graphic item and tree item ...
+[Debug] [2026-12-9 10:22:04] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-9 10:22:04] Log::Print : PG2L100H
+[Debug] [2026-12-9 10:22:04] Log::Print : This device configure situation (done bit): 1
+[Info] [2026-12-9 10:22:07] set OpenLastPath: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT/generate_bitstream/HDMI_IN_DDR3_HDMI_OUT_top.sbit
+[Debug] [2026-12-9 10:22:07] begin to get device info from CFG file...
+[Debug] [2026-12-9 10:22:07] end to get device info from CFG file...
+[Debug] [2026-12-9 10:22:07] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 10:22:07] End to update graphic item and tree item ...
+[Debug] [2026-12-9 10:22:07] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 10:22:07] End to update graphic item and tree item ...
+[Debug] [2026-12-9 10:22:07] End to deal wiht chain from server.
+[Debug] [2026-12-9 10:22:07] end the exec of open cable cmd.
+[Debug] [2026-12-9 10:22:07] COMMAND[Open config cable] execute successfully, takes 4.9 secs.
+[Debug] [2026-12-9 10:22:07] Log::Print : COMMAND[Open config cable] execute successfully, takes 4.9 secs.
+[Debug] [2026-12-9 10:22:09] Begin to send programming cmd...
+[Debug] [2026-12-9 10:22:09] Send RPC:4
+[Debug] [2026-12-9 10:22:09] Begin to send program data.
+[Debug] [2026-12-9 10:22:09] End to send program data.
+[Debug] [2026-12-9 10:22:09] Send cmd [Program:20002] OK
+[Debug] [2026-12-9 10:22:09] The value of Progress is 6
+[Debug] [2026-12-9 10:22:09] The value of Progress is 10
+[Debug] [2026-12-9 10:22:10] The value of Progress is 15
+[Debug] [2026-12-9 10:22:10] The value of Progress is 20
+[Debug] [2026-12-9 10:22:10] The value of Progress is 25
+[Debug] [2026-12-9 10:22:10] The value of Progress is 30
+[Debug] [2026-12-9 10:22:10] The value of Progress is 35
+[Debug] [2026-12-9 10:22:10] The value of Progress is 40
+[Debug] [2026-12-9 10:22:11] The value of Progress is 45
+[Debug] [2026-12-9 10:22:11] The value of Progress is 50
+[Debug] [2026-12-9 10:22:11] The value of Progress is 55
+[Debug] [2026-12-9 10:22:11] The value of Progress is 60
+[Debug] [2026-12-9 10:22:11] The value of Progress is 65
+[Debug] [2026-12-9 10:22:11] The value of Progress is 70
+[Debug] [2026-12-9 10:22:12] The value of Progress is 75
+[Debug] [2026-12-9 10:22:12] The value of Progress is 80
+[Debug] [2026-12-9 10:22:12] The value of Progress is 85
+[Debug] [2026-12-9 10:22:12] The value of Progress is 90
+[Debug] [2026-12-9 10:22:12] The value of Progress is 95
+[Debug] [2026-12-9 10:22:12] The value of Progress is 100
+[Debug] [2026-12-9 10:22:13] COMMAND[Program] execute successfully, takes 3.8 secs.
+[Debug] [2026-12-9 10:22:13] End to send programming cmd.
+[Debug] [2026-12-9 10:22:13] Log::Print : The done bit is 1
+[Debug] [2026-12-9 10:22:13] Log::Print : COMMAND[Program] execute successfully, takes 3.8 secs.
+[Debug] [2026-12-9 10:32:15] Begin to send programming cmd...
+[Debug] [2026-12-9 10:32:15] Send RPC:5
+[Debug] [2026-12-9 10:32:15] Begin to send program data.
+[Debug] [2026-12-9 10:32:15] End to send program data.
+[Debug] [2026-12-9 10:32:15] Send cmd [Program:20002] OK
+[Debug] [2026-12-9 10:32:16] The value of Progress is 6
+[Debug] [2026-12-9 10:32:16] The value of Progress is 10
+[Debug] [2026-12-9 10:32:16] The value of Progress is 15
+[Debug] [2026-12-9 10:32:16] The value of Progress is 20
+[Debug] [2026-12-9 10:32:17] The value of Progress is 25
+[Debug] [2026-12-9 10:32:17] The value of Progress is 30
+[Debug] [2026-12-9 10:32:17] The value of Progress is 35
+[Debug] [2026-12-9 10:32:17] The value of Progress is 40
+[Debug] [2026-12-9 10:32:17] The value of Progress is 45
+[Debug] [2026-12-9 10:32:17] The value of Progress is 50
+[Debug] [2026-12-9 10:32:18] The value of Progress is 55
+[Debug] [2026-12-9 10:32:18] The value of Progress is 60
+[Debug] [2026-12-9 10:32:18] The value of Progress is 65
+[Debug] [2026-12-9 10:32:18] The value of Progress is 70
+[Debug] [2026-12-9 10:32:18] The value of Progress is 75
+[Debug] [2026-12-9 10:32:18] The value of Progress is 80
+[Debug] [2026-12-9 10:32:19] The value of Progress is 85
+[Debug] [2026-12-9 10:32:19] The value of Progress is 90
+[Debug] [2026-12-9 10:32:19] The value of Progress is 95
+[Debug] [2026-12-9 10:32:19] The value of Progress is 100
+[Debug] [2026-12-9 10:32:19] COMMAND[Program] execute successfully, takes 3.9 secs.
+[Debug] [2026-12-9 10:32:19] End to send programming cmd.
+[Debug] [2026-12-9 10:32:19] Log::Print : The done bit is 1
+[Debug] [2026-12-9 10:32:19] Log::Print : COMMAND[Program] execute successfully, takes 3.9 secs.
+[Info] [2026-12-9 10:32:28] /***************************End Configration***************************/
+[Info] [2026-12-9 11:54:57] /***************************Start Configuration***************************/
+[Info] [2026-12-9 11:54:57] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:54:57] Version: 146967
+[Info] [2026-12-9 11:54:58] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:54:58] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:55:01] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-9 11:55:02] Client Local host name:SUNNY
+[Debug] [2026-12-9 11:55:02] Client Local Address:10.250.128.48
+[Debug] [2026-12-9 11:55:02] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-9 11:55:02] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-9 11:55:02] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-9 11:55:02] Finish.
+[Info] [2026-12-9 11:55:02] Connect server succeeded
+[Debug] [2026-12-9 11:55:02] Send RPC:1
+[Debug] [2026-12-9 11:55:02] Send cmd [check version information:40004] OK
+[Debug] [2026-12-9 11:55:02] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-9 11:55:03] Send RPC:2
+[Debug] [2026-12-9 11:55:03] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-9 11:55:03] Begin to send initialize chain cmd...
+[Debug] [2026-12-9 11:55:03] Send RPC:3
+[Debug] [2026-12-9 11:55:03] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-9 11:55:03] End to send initialize chain cmd.
+[Debug] [2026-12-9 11:55:03] COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-12-9 11:55:03] Log::Print : COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-12-9 11:55:04] COMMAND[get_cable_paras] execute successfully, takes 1.6 secs.
+[Debug] [2026-12-9 11:55:04] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-9 11:55:04] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.6 secs.
+[Debug] [2026-12-9 11:55:05] begin the exec of open cable cmd...
+[Debug] [2026-12-9 11:55:05] Begin to deal with chain from server...
+[Debug] [2026-12-9 11:55:05] Begin to set user chain...
+[Debug] [2026-12-9 11:55:05] End to set user chain.
+[Debug] [2026-12-9 11:55:05] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 11:55:05] End to update graphic item and tree item ...
+[Debug] [2026-12-9 11:55:05] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-9 11:55:05] Log::Print : PG2L100H
+[Debug] [2026-12-9 11:55:05] Log::Print : This device configure situation (done bit): 1
+[Info] [2026-12-9 11:55:07] set OpenLastPath: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT/generate_bitstream/HDMI_IN_DDR3_HDMI_OUT_top.sbit
+[Debug] [2026-12-9 11:55:07] begin to get device info from CFG file...
+[Debug] [2026-12-9 11:55:07] end to get device info from CFG file...
+[Debug] [2026-12-9 11:55:07] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 11:55:07] End to update graphic item and tree item ...
+[Debug] [2026-12-9 11:55:07] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 11:55:07] End to update graphic item and tree item ...
+[Debug] [2026-12-9 11:55:07] End to deal wiht chain from server.
+[Debug] [2026-12-9 11:55:07] end the exec of open cable cmd.
+[Debug] [2026-12-9 11:55:07] COMMAND[Open config cable] execute successfully, takes 4.1 secs.
+[Debug] [2026-12-9 11:55:07] Log::Print : COMMAND[Open config cable] execute successfully, takes 4.1 secs.
+[Debug] [2026-12-9 11:55:09] Begin to send programming cmd...
+[Debug] [2026-12-9 11:55:09] Send RPC:4
+[Debug] [2026-12-9 11:55:09] Begin to send program data.
+[Debug] [2026-12-9 11:55:09] End to send program data.
+[Debug] [2026-12-9 11:55:09] Send cmd [Program:20002] OK
+[Debug] [2026-12-9 11:55:26] Begin to send abort process cmd.
+[Debug] [2026-12-9 11:55:26] Begin to flush aborting cmd. 
+[Debug] [2026-12-9 11:55:26] End to flush aborting cmd. 
+[Debug] [2026-12-9 11:55:26] End to send abort process cmd.
+[Debug] [2026-12-9 11:55:26] End to send programming cmd.
+[Error] [2026-12-9 11:55:26] MsgOut: Configuration-0005: Try to abort Programming.
+[Info] [2026-12-9 11:55:27] /***************************End Configration***************************/
+[Info] [2026-12-9 11:55:31] /***************************Start Configuration***************************/
+[Info] [2026-12-9 11:55:31] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:55:31] Version: 146967
+[Info] [2026-12-9 11:55:32] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:55:32] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:55:34] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-9 11:55:34] Client Local host name:SUNNY
+[Debug] [2026-12-9 11:55:34] Client Local Address:10.250.128.48
+[Debug] [2026-12-9 11:55:34] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-9 11:55:34] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-9 11:55:35] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-9 11:55:35] Finish.
+[Info] [2026-12-9 11:55:35] Connect server succeeded
+[Debug] [2026-12-9 11:55:35] Send RPC:1
+[Debug] [2026-12-9 11:55:35] Send cmd [check version information:40004] OK
+[Debug] [2026-12-9 11:55:35] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-9 11:55:36] Send RPC:2
+[Debug] [2026-12-9 11:55:36] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-9 11:55:36] Begin to send initialize chain cmd...
+[Debug] [2026-12-9 11:55:36] Send RPC:3
+[Debug] [2026-12-9 11:55:36] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-9 11:55:36] End to send initialize chain cmd.
+[Debug] [2026-12-9 11:55:36] COMMAND[check version information] execute successfully, takes 0.6 secs.
+[Debug] [2026-12-9 11:55:36] Log::Print : COMMAND[check version information] execute successfully, takes 0.6 secs.
+[Debug] [2026-12-9 11:55:37] COMMAND[get_cable_paras] execute successfully, takes 1.6 secs.
+[Debug] [2026-12-9 11:55:37] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-9 11:55:37] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.6 secs.
+[Info] [2026-12-9 11:55:41] /***************************End Configration***************************/
+[Info] [2026-12-9 11:55:41] /***************************Start Configuration***************************/
+[Info] [2026-12-9 11:55:41] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:55:41] Version: 146967
+[Info] [2026-12-9 11:55:43] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:55:43] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:55:45] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-9 11:55:45] Client Local host name:SUNNY
+[Debug] [2026-12-9 11:55:45] Client Local Address:10.250.128.48
+[Debug] [2026-12-9 11:55:45] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-9 11:55:45] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-9 11:55:45] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-9 11:55:45] Finish.
+[Info] [2026-12-9 11:55:45] Connect server succeeded
+[Debug] [2026-12-9 11:55:45] Send RPC:1
+[Debug] [2026-12-9 11:55:45] Send cmd [check version information:40004] OK
+[Debug] [2026-12-9 11:55:45] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-9 11:56:04] Send RPC:2
+[Debug] [2026-12-9 11:56:04] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-9 11:56:04] Begin to send initialize chain cmd...
+[Debug] [2026-12-9 11:56:04] Send RPC:3
+[Debug] [2026-12-9 11:56:04] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-9 11:56:04] End to send initialize chain cmd.
+[Debug] [2026-12-9 11:56:04] COMMAND[check version information] execute successfully, takes 19.3 secs.
+[Debug] [2026-12-9 11:56:04] Log::Print : COMMAND[check version information] execute successfully, takes 19.3 secs.
+[Debug] [2026-12-9 11:56:07] COMMAND[get_cable_paras] execute successfully, takes 2.4 secs.
+[Error] [2026-12-9 11:56:07] fail to exec Open config cable cmd...
+[Debug] [2026-12-9 11:56:07] Log::Print : The cable List : 
+
+[Debug] [2026-12-9 11:56:07] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 2.4 secs.
+[Error] [2026-12-9 11:56:07] MsgOut: JtagServer-0306: No devices detected while scanning the JTAG chain, failed detecting JTAG device chain.
+[Warn] [2026-12-9 11:56:07] MsgOut: Please check the device power, cable connection situation and whether put the chip in the right way or not.
+   If these do not work, try to restart the software.
+[Error] [2026-12-9 11:56:07] MsgOut: Configuration-0008: The command 'Open config cable' execute fail.
+[Info] [2026-12-9 11:56:08] /***************************End Configration***************************/
+[Info] [2026-12-9 11:56:13] /***************************Start Configuration***************************/
+[Info] [2026-12-9 11:56:13] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:56:13] Version: 146967
+[Info] [2026-12-9 11:56:14] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:56:14] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-9 11:56:16] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-9 11:56:16] Client Local host name:SUNNY
+[Debug] [2026-12-9 11:56:16] Client Local Address:10.250.128.48
+[Debug] [2026-12-9 11:56:16] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-9 11:56:16] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-9 11:56:17] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-9 11:56:17] Finish.
+[Info] [2026-12-9 11:56:17] Connect server succeeded
+[Debug] [2026-12-9 11:56:17] Send RPC:1
+[Debug] [2026-12-9 11:56:17] Send cmd [check version information:40004] OK
+[Debug] [2026-12-9 11:56:17] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-9 11:56:17] Send RPC:2
+[Debug] [2026-12-9 11:56:17] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-9 11:56:17] Begin to send initialize chain cmd...
+[Debug] [2026-12-9 11:56:17] Send RPC:3
+[Debug] [2026-12-9 11:56:17] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-9 11:56:17] End to send initialize chain cmd.
+[Debug] [2026-12-9 11:56:17] COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-12-9 11:56:17] Log::Print : COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-12-9 11:56:19] COMMAND[get_cable_paras] execute successfully, takes 1.7 secs.
+[Debug] [2026-12-9 11:56:19] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-9 11:56:19] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.7 secs.
+[Debug] [2026-12-9 11:56:20] begin the exec of open cable cmd...
+[Debug] [2026-12-9 11:56:20] Begin to deal with chain from server...
+[Debug] [2026-12-9 11:56:20] Begin to set user chain...
+[Debug] [2026-12-9 11:56:20] End to set user chain.
+[Debug] [2026-12-9 11:56:20] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 11:56:20] End to update graphic item and tree item ...
+[Debug] [2026-12-9 11:56:20] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-9 11:56:20] Log::Print : PG2L100H
+[Debug] [2026-12-9 11:56:20] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-9 11:56:22] set OpenLastPath: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT/generate_bitstream/HDMI_IN_DDR3_HDMI_OUT_top.sbit
+[Debug] [2026-12-9 11:56:22] begin to get device info from CFG file...
+[Debug] [2026-12-9 11:56:22] end to get device info from CFG file...
+[Debug] [2026-12-9 11:56:22] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 11:56:22] End to update graphic item and tree item ...
+[Debug] [2026-12-9 11:56:22] Begin to update graphic item and tree item ...
+[Debug] [2026-12-9 11:56:22] End to update graphic item and tree item ...
+[Debug] [2026-12-9 11:56:22] End to deal wiht chain from server.
+[Debug] [2026-12-9 11:56:22] end the exec of open cable cmd.
+[Debug] [2026-12-9 11:56:22] COMMAND[Open config cable] execute successfully, takes 4.2 secs.
+[Debug] [2026-12-9 11:56:22] Log::Print : COMMAND[Open config cable] execute successfully, takes 4.2 secs.
+[Debug] [2026-12-9 11:56:23] Begin to send programming cmd...
+[Debug] [2026-12-9 11:56:23] Send RPC:4
+[Debug] [2026-12-9 11:56:23] Begin to send program data.
+[Debug] [2026-12-9 11:56:23] End to send program data.
+[Debug] [2026-12-9 11:56:23] Send cmd [Program:20002] OK
+[Debug] [2026-12-9 11:56:24] The value of Progress is 6
+[Debug] [2026-12-9 11:56:24] The value of Progress is 10
+[Debug] [2026-12-9 11:56:24] The value of Progress is 15
+[Debug] [2026-12-9 11:56:24] The value of Progress is 20
+[Debug] [2026-12-9 11:56:24] The value of Progress is 25
+[Debug] [2026-12-9 11:56:25] The value of Progress is 30
+[Debug] [2026-12-9 11:56:25] The value of Progress is 35
+[Debug] [2026-12-9 11:56:25] The value of Progress is 40
+[Debug] [2026-12-9 11:56:25] The value of Progress is 45
+[Debug] [2026-12-9 11:56:25] The value of Progress is 50
+[Debug] [2026-12-9 11:56:25] The value of Progress is 55
+[Debug] [2026-12-9 11:56:26] The value of Progress is 60
+[Debug] [2026-12-9 11:56:26] The value of Progress is 65
+[Debug] [2026-12-9 11:56:26] The value of Progress is 70
+[Debug] [2026-12-9 11:56:26] The value of Progress is 75
+[Debug] [2026-12-9 11:56:26] The value of Progress is 80
+[Debug] [2026-12-9 11:56:26] The value of Progress is 85
+[Debug] [2026-12-9 11:56:27] The value of Progress is 90
+[Debug] [2026-12-9 11:56:27] The value of Progress is 95
+[Debug] [2026-12-9 11:56:27] The value of Progress is 100
+[Debug] [2026-12-9 11:56:27] COMMAND[Program] execute successfully, takes 3.5 secs.
+[Debug] [2026-12-9 11:56:27] End to send programming cmd.
+[Debug] [2026-12-9 11:56:27] Log::Print : The done bit is 1
+[Debug] [2026-12-9 11:56:27] Log::Print : COMMAND[Program] execute successfully, takes 3.5 secs.
+[Info] [2026-12-9 11:56:55] /***************************End Configration***************************/
+[Info] [2026-12-10 16:18:36] /***************************Start Configuration***************************/
+[Info] [2026-12-10 16:18:36] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-10 16:18:36] Version: 146967
+[Info] [2026-12-10 16:18:37] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-10 16:18:37] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-10 16:18:39] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-10 16:18:39] Client Local host name:SUNNY
+[Debug] [2026-12-10 16:18:39] Client Local Address:10.250.128.48
+[Debug] [2026-12-10 16:18:39] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-10 16:18:39] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-10 16:18:39] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-10 16:18:39] Finish.
+[Info] [2026-12-10 16:18:39] Connect server succeeded
+[Debug] [2026-12-10 16:18:39] Send RPC:1
+[Debug] [2026-12-10 16:18:39] Send cmd [check version information:40004] OK
+[Debug] [2026-12-10 16:18:39] Send RPC:2
+[Debug] [2026-12-10 16:18:39] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-10 16:18:39] Begin to send initialize chain cmd...
+[Debug] [2026-12-10 16:18:39] Send RPC:3
+[Debug] [2026-12-10 16:18:39] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-10 16:18:39] End to send initialize chain cmd.
+[Debug] [2026-12-10 16:18:39] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-12-10 16:18:39] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-10 16:18:39] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Error] [2026-12-10 16:18:39] Fail to exec CableParas command.
+[Error] [2026-12-10 16:18:39] fail to exec Open config cable cmd...
+[Debug] [2026-12-10 16:18:39] Log::Print : The cable List : 
+
+[Error] [2026-12-10 16:18:39] MsgOut: Configuration-0008: The command 'get_cable_paras' execute fail.
+[Error] [2026-12-10 16:18:39] MsgOut: JtagServer-0613: Server is busy now, please wait for a moment and try again.
+[Warn] [2026-12-10 16:18:39] MsgOut: Please check the device power, cable connection situation and whether put the chip in the right way or not.
+   If these do not work, try to restart the software.
+[Error] [2026-12-10 16:18:39] MsgOut: Configuration-0008: The command 'Open config cable' execute fail.
+[Info] [2026-12-10 16:18:41] /***************************End Configration***************************/
+[Info] [2026-12-10 16:18:42] /***************************Start Configuration***************************/
+[Info] [2026-12-10 16:18:42] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-10 16:18:42] Version: 146967
+[Info] [2026-12-10 16:18:43] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-10 16:18:43] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-10 16:18:45] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-10 16:18:45] Client Local host name:SUNNY
+[Debug] [2026-12-10 16:18:45] Client Local Address:10.250.128.48
+[Debug] [2026-12-10 16:18:45] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-10 16:18:45] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-10 16:18:45] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-10 16:18:45] Finish.
+[Info] [2026-12-10 16:18:45] Connect server succeeded
+[Debug] [2026-12-10 16:18:45] Send RPC:1
+[Debug] [2026-12-10 16:18:45] Send cmd [check version information:40004] OK
+[Debug] [2026-12-10 16:18:45] Send RPC:2
+[Debug] [2026-12-10 16:18:45] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-10 16:18:45] Begin to send initialize chain cmd...
+[Debug] [2026-12-10 16:18:45] Send RPC:3
+[Debug] [2026-12-10 16:18:45] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-10 16:18:45] End to send initialize chain cmd.
+[Debug] [2026-12-10 16:18:45] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-12-10 16:18:45] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-10 16:18:45] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Error] [2026-12-10 16:18:45] Fail to exec CableParas command.
+[Error] [2026-12-10 16:18:45] fail to exec Open config cable cmd...
+[Debug] [2026-12-10 16:18:45] Log::Print : The cable List : 
+
+[Error] [2026-12-10 16:18:45] MsgOut: Configuration-0008: The command 'get_cable_paras' execute fail.
+[Error] [2026-12-10 16:18:45] MsgOut: JtagServer-0613: Server is busy now, please wait for a moment and try again.
+[Warn] [2026-12-10 16:18:45] MsgOut: Please check the device power, cable connection situation and whether put the chip in the right way or not.
+   If these do not work, try to restart the software.
+[Error] [2026-12-10 16:18:45] MsgOut: Configuration-0008: The command 'Open config cable' execute fail.
+[Info] [2026-12-10 16:18:47] /***************************End Configration***************************/
+[Info] [2026-12-10 16:18:53] /***************************Start Configuration***************************/
+[Info] [2026-12-10 16:18:53] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-10 16:18:53] Version: 146967
+[Info] [2026-12-10 16:18:54] Current Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-10 16:18:54] PDS Dir Path: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-10 16:18:56] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-10 16:18:56] Client Local host name:SUNNY
+[Debug] [2026-12-10 16:18:56] Client Local Address:10.250.128.48
+[Debug] [2026-12-10 16:18:56] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-10 16:18:56] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-10 16:18:56] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-10 16:18:56] Finish.
+[Info] [2026-12-10 16:18:56] Connect server succeeded
+[Debug] [2026-12-10 16:18:56] Send RPC:1
+[Debug] [2026-12-10 16:18:56] Send cmd [check version information:40004] OK
+[Debug] [2026-12-10 16:18:56] Send RPC:2
+[Debug] [2026-12-10 16:18:56] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-10 16:18:56] Begin to send initialize chain cmd...
+[Debug] [2026-12-10 16:18:56] Send RPC:3
+[Debug] [2026-12-10 16:18:56] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-10 16:18:56] End to send initialize chain cmd.
+[Debug] [2026-12-10 16:18:56] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-12-10 16:18:56] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-10 16:18:56] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-12-10 16:18:58] COMMAND[get_cable_paras] execute successfully, takes 1.8 secs.
+[Debug] [2026-12-10 16:18:58] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-10 16:18:58] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.8 secs.
+[Debug] [2026-12-10 16:18:58] begin the exec of open cable cmd...
+[Debug] [2026-12-10 16:18:58] Begin to deal with chain from server...
+[Debug] [2026-12-10 16:18:58] Begin to set user chain...
+[Debug] [2026-12-10 16:18:58] End to set user chain.
+[Debug] [2026-12-10 16:18:58] Begin to update graphic item and tree item ...
+[Debug] [2026-12-10 16:18:58] End to update graphic item and tree item ...
+[Debug] [2026-12-10 16:18:58] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-10 16:18:58] Log::Print : PG2L100H
+[Debug] [2026-12-10 16:18:58] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-10 16:19:01] set OpenLastPath: D:/ziguang_program/HDMI_IN_DDR3_HDMI_OUT/generate_bitstream/HDMI_IN_DDR3_HDMI_OUT_top.sbit
+[Debug] [2026-12-10 16:19:01] begin to get device info from CFG file...
+[Debug] [2026-12-10 16:19:01] end to get device info from CFG file...
+[Debug] [2026-12-10 16:19:01] Begin to update graphic item and tree item ...
+[Debug] [2026-12-10 16:19:01] End to update graphic item and tree item ...
+[Debug] [2026-12-10 16:19:01] Begin to update graphic item and tree item ...
+[Debug] [2026-12-10 16:19:01] End to update graphic item and tree item ...
+[Debug] [2026-12-10 16:19:01] End to deal wiht chain from server.
+[Debug] [2026-12-10 16:19:01] end the exec of open cable cmd.
+[Debug] [2026-12-10 16:19:01] COMMAND[Open config cable] execute successfully, takes 5.6 secs.
+[Debug] [2026-12-10 16:19:01] Log::Print : COMMAND[Open config cable] execute successfully, takes 5.6 secs.
+[Debug] [2026-12-10 16:19:03] Begin to send programming cmd...
+[Debug] [2026-12-10 16:19:04] Send RPC:4
+[Debug] [2026-12-10 16:19:04] Begin to send program data.
+[Debug] [2026-12-10 16:19:04] End to send program data.
+[Debug] [2026-12-10 16:19:04] Send cmd [Program:20002] OK
+[Debug] [2026-12-10 16:19:04] The value of Progress is 6
+[Debug] [2026-12-10 16:19:04] The value of Progress is 10
+[Debug] [2026-12-10 16:19:04] The value of Progress is 15
+[Debug] [2026-12-10 16:19:04] The value of Progress is 20
+[Debug] [2026-12-10 16:19:05] The value of Progress is 25
+[Debug] [2026-12-10 16:19:05] The value of Progress is 30
+[Debug] [2026-12-10 16:19:05] The value of Progress is 35
+[Debug] [2026-12-10 16:19:05] The value of Progress is 40
+[Debug] [2026-12-10 16:19:05] The value of Progress is 45
+[Debug] [2026-12-10 16:19:05] The value of Progress is 50
+[Debug] [2026-12-10 16:19:06] The value of Progress is 55
+[Debug] [2026-12-10 16:19:06] The value of Progress is 60
+[Debug] [2026-12-10 16:19:06] The value of Progress is 65
+[Debug] [2026-12-10 16:19:06] The value of Progress is 70
+[Debug] [2026-12-10 16:19:06] The value of Progress is 75
+[Debug] [2026-12-10 16:19:06] The value of Progress is 80
+[Debug] [2026-12-10 16:19:07] The value of Progress is 85
+[Debug] [2026-12-10 16:19:07] The value of Progress is 90
+[Debug] [2026-12-10 16:19:07] The value of Progress is 95
+[Debug] [2026-12-10 16:19:07] The value of Progress is 100
+[Debug] [2026-12-10 16:19:07] COMMAND[Program] execute successfully, takes 3.9 secs.
+[Debug] [2026-12-10 16:19:07] End to send programming cmd.
+[Debug] [2026-12-10 16:19:07] Log::Print : The done bit is 1
+[Debug] [2026-12-10 16:19:07] Log::Print : COMMAND[Program] execute successfully, takes 3.9 secs.
+[Info] [2026-12-10 16:19:11] /***************************End Configration***************************/
+[Info] [2026-12-25 15:53:19] /***************************Start Configuration***************************/
+[Info] [2026-12-25 15:53:19] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-25 15:53:19] Version: 146967
+[Info] [2026-12-25 15:53:20] Current Path: F:/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-25 15:53:20] PDS Dir Path: F:/HDMI_IN_DDR3_HDMI_OUT
+[Info] [2026-12-25 15:53:22] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-25 15:53:22] Client Local host name:stu27
+[Debug] [2026-12-25 15:53:22] Client Local Address:10.251.155.77
+[Debug] [2026-12-25 15:53:22] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-25 15:53:22] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-25 15:53:22] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-25 15:53:22] Finish.
+[Info] [2026-12-25 15:53:22] Connect server succeeded
+[Debug] [2026-12-25 15:53:22] Send RPC:1
+[Debug] [2026-12-25 15:53:22] Send cmd [check version information:40004] OK
+[Debug] [2026-12-25 15:53:22] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-25 15:53:22] Send RPC:2
+[Debug] [2026-12-25 15:53:22] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-25 15:53:22] Begin to send initialize chain cmd...
+[Debug] [2026-12-25 15:53:22] Send RPC:3
+[Debug] [2026-12-25 15:53:22] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-25 15:53:22] End to send initialize chain cmd.
+[Debug] [2026-12-25 15:53:22] COMMAND[check version information] execute successfully, takes 0.4 secs.
+[Debug] [2026-12-25 15:53:22] Log::Print : COMMAND[check version information] execute successfully, takes 0.4 secs.
+[Debug] [2026-12-25 15:53:24] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-12-25 15:53:24] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-25 15:53:24] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Error] [2026-12-25 15:53:29] fail to exec Open config cable cmd...
+[Debug] [2026-12-25 15:53:29] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Error] [2026-12-25 15:53:29] MsgOut: JtagServer-0306: No devices detected while scanning the JTAG chain, failed detecting JTAG device chain.
+[Warn] [2026-12-25 15:53:29] MsgOut: Please check the device power, cable connection situation and whether put the chip in the right way or not.
+   If these do not work, try to restart the software.
+[Error] [2026-12-25 15:53:29] MsgOut: Configuration-0008: The command 'Open config cable' execute fail.
+[Debug] [2026-12-25 15:53:35] Begin to send initialize chain cmd...
+[Debug] [2026-12-25 15:53:35] Send RPC:4
+[Debug] [2026-12-25 15:53:35] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-25 15:53:35] End to send initialize chain cmd.
+[Debug] [2026-12-25 15:53:36] begin the exec of open cable cmd...
+[Debug] [2026-12-25 15:53:36] Begin to deal with chain from server...
+[Debug] [2026-12-25 15:53:36] Begin to set user chain...
+[Debug] [2026-12-25 15:53:36] End to set user chain.
+[Debug] [2026-12-25 15:53:36] Begin to update graphic item and tree item ...
+[Debug] [2026-12-25 15:53:36] End to update graphic item and tree item ...
+[Debug] [2026-12-25 15:53:36] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-25 15:53:36] Log::Print : PG2L100H
+[Debug] [2026-12-25 15:53:36] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-25 15:53:38] set OpenLastPath: F:/HDMI_IN_DDR3_HDMI_OUT/generate_bitstream/HDMI_IN_DDR3_HDMI_OUT_top.sbit
+[Debug] [2026-12-25 15:53:38] begin to get device info from CFG file...
+[Debug] [2026-12-25 15:53:38] end to get device info from CFG file...
+[Debug] [2026-12-25 15:53:38] Begin to update graphic item and tree item ...
+[Debug] [2026-12-25 15:53:38] End to update graphic item and tree item ...
+[Debug] [2026-12-25 15:53:38] Begin to update graphic item and tree item ...
+[Debug] [2026-12-25 15:53:38] End to update graphic item and tree item ...
+[Debug] [2026-12-25 15:53:38] End to deal wiht chain from server.
+[Debug] [2026-12-25 15:53:38] end the exec of open cable cmd.
+[Debug] [2026-12-25 15:53:38] COMMAND[Open config cable] execute successfully, takes 2.9 secs.
+[Debug] [2026-12-25 15:53:38] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.9 secs.
+[Debug] [2026-12-25 15:53:40] Begin to send programming cmd...
+[Debug] [2026-12-25 15:53:40] Send RPC:5
+[Debug] [2026-12-25 15:53:40] Begin to send program data.
+[Debug] [2026-12-25 15:53:40] End to send program data.
+[Debug] [2026-12-25 15:53:40] Send cmd [Program:20002] OK
+[Debug] [2026-12-25 15:53:41] The value of Progress is 6
+[Debug] [2026-12-25 15:53:41] The value of Progress is 10
+[Debug] [2026-12-25 15:53:41] The value of Progress is 15
+[Debug] [2026-12-25 15:53:41] The value of Progress is 20
+[Debug] [2026-12-25 15:53:41] The value of Progress is 25
+[Debug] [2026-12-25 15:53:41] The value of Progress is 30
+[Debug] [2026-12-25 15:53:41] The value of Progress is 35
+[Debug] [2026-12-25 15:53:42] The value of Progress is 40
+[Debug] [2026-12-25 15:53:42] The value of Progress is 45
+[Debug] [2026-12-25 15:53:42] The value of Progress is 50
+[Debug] [2026-12-25 15:53:42] The value of Progress is 55
+[Debug] [2026-12-25 15:53:42] The value of Progress is 60
+[Debug] [2026-12-25 15:53:42] The value of Progress is 65
+[Debug] [2026-12-25 15:53:43] The value of Progress is 70
+[Debug] [2026-12-25 15:53:43] The value of Progress is 75
+[Debug] [2026-12-25 15:53:43] The value of Progress is 80
+[Debug] [2026-12-25 15:53:43] The value of Progress is 85
+[Debug] [2026-12-25 15:53:43] The value of Progress is 90
+[Debug] [2026-12-25 15:53:43] The value of Progress is 95
+[Debug] [2026-12-25 15:53:43] The value of Progress is 100
+[Debug] [2026-12-25 15:53:44] COMMAND[Program] execute successfully, takes 3.9 secs.
+[Debug] [2026-12-25 15:53:44] End to send programming cmd.
+[Debug] [2026-12-25 15:53:44] Log::Print : The done bit is 1
+[Debug] [2026-12-25 15:53:44] Log::Print : COMMAND[Program] execute successfully, takes 3.9 secs.
+[Info] [2026-12-25 15:57:38] /***************************End Configration***************************/

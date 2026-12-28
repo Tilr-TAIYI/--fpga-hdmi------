@@ -1,0 +1,526 @@
+[Info] [2025-2-20 17:12:39] /***************************Start jtagserver***************************/
+[Info] [2025-2-20 17:12:39] Path: d:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-2-20 17:12:39] Version: 146967
+[Debug] [2025-2-20 17:12:39] Add a new user_thread, socket descriptor is 1080 user_thread id is 00000000000031E0
+[Debug] [2025-2-20 17:12:39] After adding, map size is : 1
+[Debug] [2025-2-20 17:12:39] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-2-20 17:12:39] Remove the header data from the client, index : 0
+[Debug] [2025-2-20 17:12:39] _total_bytes_size : 160
+[Debug] [2025-2-20 17:12:39] Add a new user_thread, socket descriptor is 1004 user_thread id is 00000000000031E0
+[Debug] [2025-2-20 17:12:39] After adding, map size is : 2
+[Debug] [2025-2-20 17:12:39] Remove the header data from the client, index : 0
+[Debug] [2025-2-20 17:12:39] _total_bytes_size : 96
+[Debug] [2025-2-20 17:12:39] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-2-20 17:12:39] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-2-20 17:12:40] cmd operation get_cable_paras releases locker
+[Debug] [2025-2-20 17:12:40] Remove the header data from the client, index : 0
+[Debug] [2025-2-20 17:12:40] _total_bytes_size : 90
+[Debug] [2025-2-20 17:12:40] cmd id :10001cmd name : open_cable
+[Debug] [2025-2-20 17:12:40] the idcode from the scanning is: 0x50602899
+[Debug] [2025-2-20 17:12:40] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:12:40] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:12:40] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:12:40] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR1
+[Debug] [2025-2-20 17:12:40] Debug core 0 version id is 0x800f8018
+[Warn] [2025-2-20 17:12:40] Version id of degug core 0 is invalid : 0x800f8018
+[Warn] [2025-2-20 17:12:40] Version id of degug core 1 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 2 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 3 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 4 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 5 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 6 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 7 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 8 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 9 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 10 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 11 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 12 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 13 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 14 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 15 is invalid : 0x0
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR2
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR3
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR4
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR1
+[Debug] [2025-2-20 17:12:40] Debug core 0 version id is 0x9001f003
+[Warn] [2025-2-20 17:12:40] Version id of degug core 1 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 2 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 3 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 4 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 5 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 6 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 7 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 8 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 9 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 10 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 11 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 12 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 13 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 14 is invalid : 0x0
+[Warn] [2025-2-20 17:12:40] Version id of degug core 15 is invalid : 0x0
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR1
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0x0
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR2
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR3
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR4
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR1
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR2
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR3
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR4
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR1
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0x0
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR2
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR3
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:12:40] use jtag hub: USERDR4
+[Warn] [2025-2-20 17:12:40] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:12:41] cmd operation open_cable releases locker
+[Debug] [2025-2-20 17:14:45] Remove the header data from the client, index : 0
+[Debug] [2025-2-20 17:14:45] _total_bytes_size : 1f7c
+[Debug] [2025-2-20 17:14:45] cmd id :2712cmd name : configure
+[Debug] [2025-2-20 17:14:45] the idcode from the scanning is: 0x50602899
+[Debug] [2025-2-20 17:14:45] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:45] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:45] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:45] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:45] begin to read back config registerregAddr is 4
+[Debug] [2025-2-20 17:14:45] progress bar is 6
+[Debug] [2025-2-20 17:14:46] progress bar is 10
+[Debug] [2025-2-20 17:14:46] progress bar is 15
+[Debug] [2025-2-20 17:14:46] progress bar is 20
+[Debug] [2025-2-20 17:14:46] progress bar is 25
+[Debug] [2025-2-20 17:14:46] progress bar is 30
+[Debug] [2025-2-20 17:14:46] progress bar is 35
+[Debug] [2025-2-20 17:14:46] progress bar is 40
+[Debug] [2025-2-20 17:14:47] progress bar is 45
+[Debug] [2025-2-20 17:14:47] progress bar is 50
+[Debug] [2025-2-20 17:14:47] progress bar is 55
+[Debug] [2025-2-20 17:14:47] progress bar is 60
+[Debug] [2025-2-20 17:14:47] progress bar is 65
+[Debug] [2025-2-20 17:14:47] progress bar is 70
+[Debug] [2025-2-20 17:14:48] progress bar is 75
+[Debug] [2025-2-20 17:14:48] progress bar is 80
+[Debug] [2025-2-20 17:14:48] progress bar is 85
+[Debug] [2025-2-20 17:14:48] progress bar is 90
+[Debug] [2025-2-20 17:14:48] progress bar is 95
+[Debug] [2025-2-20 17:14:48] progress bar is 100
+[Debug] [2025-2-20 17:14:48] the value in the status register is :1572000
+[Debug] [2025-2-20 17:14:49] the idcode from the scanning is: 0x50602899
+[Debug] [2025-2-20 17:14:49] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:49] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:49] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:49] the idcode from the scanning is: 0x0
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR1
+[Debug] [2025-2-20 17:14:49] Debug core 0 version id is 0x800f8018
+[Warn] [2025-2-20 17:14:49] Version id of degug core 0 is invalid : 0x800f8018
+[Warn] [2025-2-20 17:14:49] Version id of degug core 1 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 2 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 3 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 4 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 5 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 6 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 7 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 8 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 9 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 10 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 11 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 12 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 13 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 14 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 15 is invalid : 0x0
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR2
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR3
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR4
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR1
+[Debug] [2025-2-20 17:14:49] Debug core 0 version id is 0x9001f003
+[Warn] [2025-2-20 17:14:49] Version id of degug core 1 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 2 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 3 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 4 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 5 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 6 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 7 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 8 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 9 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 10 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 11 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 12 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 13 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 14 is invalid : 0x0
+[Warn] [2025-2-20 17:14:49] Version id of degug core 15 is invalid : 0x0
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR1
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0x0
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR2
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR3
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR4
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR1
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR2
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR3
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR4
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR1
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0x0
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR2
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR3
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:14:49] use jtag hub: USERDR4
+[Warn] [2025-2-20 17:14:49] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2025-2-20 17:14:49] cmd operation configure releases locker
+[Info] [2026-9-24 21:51:04] /***************************Start jtagserver***************************/
+[Info] [2026-9-24 21:51:04] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-9-24 21:51:04] Version: 146967
+[Debug] [2026-9-24 21:51:07] Add a new user_thread, socket descriptor is 1188 user_thread id is 0000000000002C30
+[Debug] [2026-9-24 21:51:07] After adding, map size is : 1
+[Debug] [2026-9-24 21:51:07] Add a new user_thread, socket descriptor is 216 user_thread id is 0000000000002C30
+[Debug] [2026-9-24 21:51:07] After adding, map size is : 2
+[Debug] [2026-9-24 21:51:07] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-9-24 21:51:07] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-9-24 21:51:07] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:07] _total_bytes_size : 160
+[Debug] [2026-9-24 21:51:07] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:07] _total_bytes_size : 96
+[Debug] [2026-9-24 21:51:07] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-9-24 21:51:09] cmd operation get_cable_paras releases locker
+[Debug] [2026-9-24 21:51:09] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:09] _total_bytes_size : 101
+[Debug] [2026-9-24 21:51:09] cmd id :20001cmd name : Open config cable
+[Error] [2026-9-24 21:51:09] Hardware handler is invalid
+[Debug] [2026-9-24 21:51:09] cmd operation Open config cable releases locker
+[Debug] [2026-9-24 21:51:28] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:28] _total_bytes_size : 101
+[Debug] [2026-9-24 21:51:28] cmd id :20001cmd name : Open config cable
+[Error] [2026-9-24 21:51:28] Hardware handler is invalid
+[Debug] [2026-9-24 21:51:28] cmd operation Open config cable releases locker
+[Info] [2026-9-24 21:51:37] /***************************Start jtagserver***************************/
+[Info] [2026-9-24 21:51:37] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-9-24 21:51:37] Version: 146967
+[Debug] [2026-9-24 21:51:39] Add a new user_thread, socket descriptor is 1140 user_thread id is 0000000000007F2C
+[Debug] [2026-9-24 21:51:39] After adding, map size is : 1
+[Debug] [2026-9-24 21:51:39] Add a new user_thread, socket descriptor is 1116 user_thread id is 0000000000007F2C
+[Debug] [2026-9-24 21:51:39] After adding, map size is : 2
+[Debug] [2026-9-24 21:51:39] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-9-24 21:51:39] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-9-24 21:51:39] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:39] _total_bytes_size : 160
+[Debug] [2026-9-24 21:51:39] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:39] _total_bytes_size : 96
+[Debug] [2026-9-24 21:51:39] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-9-24 21:51:41] cmd operation get_cable_paras releases locker
+[Debug] [2026-9-24 21:51:41] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:41] _total_bytes_size : 101
+[Debug] [2026-9-24 21:51:41] cmd id :20001cmd name : Open config cable
+[Debug] [2026-9-24 21:51:41] the idcode from the scanning is: 0x50602899
+[Debug] [2026-9-24 21:51:41] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:41] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:41] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:41] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:41] cmd operation Open config cable releases locker
+[Debug] [2026-9-24 21:51:47] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:51:47] _total_bytes_size : 410
+[Debug] [2026-9-24 21:51:47] cmd id :4e22cmd name : Program
+[Debug] [2026-9-24 21:51:47] the idcode from the scanning is: 0x50602899
+[Debug] [2026-9-24 21:51:47] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:47] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:47] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:47] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:51:47] begin to read back config registerregAddr is 4
+[Debug] [2026-9-24 21:51:47] progress bar is 6
+[Debug] [2026-9-24 21:51:47] progress bar is 10
+[Debug] [2026-9-24 21:51:47] progress bar is 15
+[Debug] [2026-9-24 21:51:48] progress bar is 20
+[Debug] [2026-9-24 21:51:48] progress bar is 25
+[Debug] [2026-9-24 21:51:48] progress bar is 30
+[Debug] [2026-9-24 21:51:48] progress bar is 35
+[Debug] [2026-9-24 21:51:48] progress bar is 40
+[Debug] [2026-9-24 21:51:48] progress bar is 45
+[Debug] [2026-9-24 21:51:49] progress bar is 50
+[Debug] [2026-9-24 21:51:49] progress bar is 55
+[Debug] [2026-9-24 21:51:49] progress bar is 60
+[Debug] [2026-9-24 21:51:49] progress bar is 65
+[Debug] [2026-9-24 21:51:49] progress bar is 70
+[Debug] [2026-9-24 21:51:49] progress bar is 75
+[Debug] [2026-9-24 21:51:50] progress bar is 80
+[Debug] [2026-9-24 21:51:50] progress bar is 85
+[Debug] [2026-9-24 21:51:50] progress bar is 90
+[Debug] [2026-9-24 21:51:50] progress bar is 95
+[Debug] [2026-9-24 21:51:50] progress bar is 100
+[Debug] [2026-9-24 21:51:50] the value in the status register is :1572000
+[Debug] [2026-9-24 21:51:50] cmd operation Program releases locker
+[Debug] [2026-9-24 21:53:17] Remove the header data from the client, index : 0
+[Debug] [2026-9-24 21:53:17] _total_bytes_size : 1040
+[Debug] [2026-9-24 21:53:17] cmd id :20002cmd name : Program
+[Debug] [2026-9-24 21:53:17] the idcode from the scanning is: 0x50602899
+[Debug] [2026-9-24 21:53:17] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:53:17] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:53:17] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:53:17] the idcode from the scanning is: 0x0
+[Debug] [2026-9-24 21:53:17] begin to read back config registerregAddr is 4
+[Debug] [2026-9-24 21:53:17] progress bar is 6
+[Debug] [2026-9-24 21:53:17] progress bar is 10
+[Debug] [2026-9-24 21:53:17] progress bar is 15
+[Debug] [2026-9-24 21:53:17] progress bar is 20
+[Debug] [2026-9-24 21:53:18] progress bar is 25
+[Debug] [2026-9-24 21:53:18] progress bar is 30
+[Debug] [2026-9-24 21:53:18] progress bar is 35
+[Debug] [2026-9-24 21:53:18] progress bar is 40
+[Debug] [2026-9-24 21:53:18] progress bar is 45
+[Debug] [2026-9-24 21:53:18] progress bar is 50
+[Debug] [2026-9-24 21:53:19] progress bar is 55
+[Debug] [2026-9-24 21:53:19] progress bar is 60
+[Debug] [2026-9-24 21:53:19] progress bar is 65
+[Debug] [2026-9-24 21:53:19] progress bar is 70
+[Debug] [2026-9-24 21:53:19] progress bar is 75
+[Debug] [2026-9-24 21:53:19] progress bar is 80
+[Debug] [2026-9-24 21:53:19] progress bar is 85
+[Debug] [2026-9-24 21:53:20] progress bar is 90
+[Debug] [2026-9-24 21:53:20] progress bar is 95
+[Debug] [2026-9-24 21:53:20] progress bar is 100
+[Debug] [2026-9-24 21:53:20] the value in the status register is :1572000
+[Debug] [2026-9-24 21:53:20] cmd operation Program releases locker
+[Info] [2026-12-9 11:55:02] /***************************Start jtagserver***************************/
+[Info] [2026-12-9 11:55:02] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:55:02] Version: 146967
+[Debug] [2026-12-9 11:55:03] Add a new user_thread, socket descriptor is 1140 user_thread id is 0000000000003724
+[Debug] [2026-12-9 11:55:03] After adding, map size is : 1
+[Debug] [2026-12-9 11:55:03] Add a new user_thread, socket descriptor is 1084 user_thread id is 0000000000003724
+[Debug] [2026-12-9 11:55:03] After adding, map size is : 2
+[Debug] [2026-12-9 11:55:03] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-9 11:55:03] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-9 11:55:03] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:03] _total_bytes_size : 160
+[Debug] [2026-12-9 11:55:03] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:03] _total_bytes_size : 96
+[Debug] [2026-12-9 11:55:03] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-9 11:55:04] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-9 11:55:04] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:04] _total_bytes_size : 101
+[Debug] [2026-12-9 11:55:04] cmd id :20001cmd name : Open config cable
+[Debug] [2026-12-9 11:55:04] the idcode from the scanning is: 0x50602899
+[Debug] [2026-12-9 11:55:04] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:04] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:04] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:04] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:05] cmd operation Open config cable releases locker
+[Debug] [2026-12-9 11:55:09] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:09] _total_bytes_size : 2b4
+[Debug] [2026-12-9 11:55:09] cmd id :4e22cmd name : Program
+[Debug] [2026-12-9 11:55:09] the idcode from the scanning is: 0x50602899
+[Debug] [2026-12-9 11:55:09] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:09] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:09] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:09] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:55:09] begin to read back config registerregAddr is 4
+[Error] [2026-12-9 11:55:09] E:CM Error: Write JTAG operation(10003) error. In function cdt_cable_manager::PgUsbIIOperator::Write at line 1177 in file g:\wf\2022.2\output_files\oem\FAB_Develop\branches\pds_2022.2\source\sw\cdt\cablemgr\CablePgUsb.cpp compiled at Jan 31 2024.
+[Debug] [2026-12-9 11:55:26] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:26] _total_bytes_size : 5c
+[Debug] [2026-12-9 11:55:26] cmd id :9c45cmd name : Abort Process
+[Info] [2026-12-9 11:55:34] /***************************Start jtagserver***************************/
+[Info] [2026-12-9 11:55:34] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:55:34] Version: 146967
+[Debug] [2026-12-9 11:55:36] Add a new user_thread, socket descriptor is 1200 user_thread id is 0000000000002960
+[Debug] [2026-12-9 11:55:36] After adding, map size is : 1
+[Debug] [2026-12-9 11:55:36] Add a new user_thread, socket descriptor is 1204 user_thread id is 0000000000002960
+[Debug] [2026-12-9 11:55:36] After adding, map size is : 2
+[Debug] [2026-12-9 11:55:36] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-9 11:55:36] 
+[Debug] [2026-12-9 11:55:36] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:36] _total_bytes_size : 160
+[Debug] [2026-12-9 11:55:36] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:36] _total_bytes_size : 96
+[Debug] [2026-12-9 11:55:36] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-9 11:55:37] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-9 11:55:37] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:55:37] _total_bytes_size : 101
+[Debug] [2026-12-9 11:55:37] cmd id :20001cmd name : Open config cable
+[Info] [2026-12-9 11:55:45] /***************************Start jtagserver***************************/
+[Info] [2026-12-9 11:55:45] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:55:45] Version: 146967
+[Debug] [2026-12-9 11:56:04] Add a new user_thread, socket descriptor is 212 user_thread id is 0000000000005224
+[Debug] [2026-12-9 11:56:04] After adding, map size is : 1
+[Debug] [2026-12-9 11:56:04] Add a new user_thread, socket descriptor is 1060 user_thread id is 0000000000005224
+[Debug] [2026-12-9 11:56:04] After adding, map size is : 2
+[Debug] [2026-12-9 11:56:04] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-9 11:56:04] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-9 11:56:04] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:56:04] _total_bytes_size : 160
+[Debug] [2026-12-9 11:56:04] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:56:04] _total_bytes_size : 96
+[Debug] [2026-12-9 11:56:04] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-9 11:56:07] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-9 11:56:07] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:56:07] _total_bytes_size : 101
+[Debug] [2026-12-9 11:56:07] cmd id :20001cmd name : Open config cable
+[Error] [2026-12-9 11:56:07] Hardware handler is invalid
+[Debug] [2026-12-9 11:56:07] cmd operation Open config cable releases locker
+[Info] [2026-12-9 11:56:16] /***************************Start jtagserver***************************/
+[Info] [2026-12-9 11:56:16] Path: D:/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-9 11:56:16] Version: 146967
+[Debug] [2026-12-9 11:56:17] Add a new user_thread, socket descriptor is 1076 user_thread id is 0000000000005650
+[Debug] [2026-12-9 11:56:17] After adding, map size is : 1
+[Debug] [2026-12-9 11:56:17] Add a new user_thread, socket descriptor is 1136 user_thread id is 0000000000005650
+[Debug] [2026-12-9 11:56:17] After adding, map size is : 2
+[Debug] [2026-12-9 11:56:17] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-9 11:56:17] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-9 11:56:17] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:56:17] _total_bytes_size : 160
+[Debug] [2026-12-9 11:56:17] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:56:17] _total_bytes_size : 96
+[Debug] [2026-12-9 11:56:17] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-9 11:56:19] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-9 11:56:19] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:56:19] _total_bytes_size : 101
+[Debug] [2026-12-9 11:56:19] cmd id :20001cmd name : Open config cable
+[Debug] [2026-12-9 11:56:19] the idcode from the scanning is: 0x50602899
+[Debug] [2026-12-9 11:56:19] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:19] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:19] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:19] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:20] cmd operation Open config cable releases locker
+[Debug] [2026-12-9 11:56:23] Remove the header data from the client, index : 0
+[Debug] [2026-12-9 11:56:23] _total_bytes_size : 2b4
+[Debug] [2026-12-9 11:56:23] cmd id :4e22cmd name : Program
+[Debug] [2026-12-9 11:56:24] the idcode from the scanning is: 0x50602899
+[Debug] [2026-12-9 11:56:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-9 11:56:24] begin to read back config registerregAddr is 4
+[Debug] [2026-12-9 11:56:24] progress bar is 6
+[Debug] [2026-12-9 11:56:24] progress bar is 10
+[Debug] [2026-12-9 11:56:24] progress bar is 15
+[Debug] [2026-12-9 11:56:24] progress bar is 20
+[Debug] [2026-12-9 11:56:24] progress bar is 25
+[Debug] [2026-12-9 11:56:25] progress bar is 30
+[Debug] [2026-12-9 11:56:25] progress bar is 35
+[Debug] [2026-12-9 11:56:25] progress bar is 40
+[Debug] [2026-12-9 11:56:25] progress bar is 45
+[Debug] [2026-12-9 11:56:25] progress bar is 50
+[Debug] [2026-12-9 11:56:25] progress bar is 55
+[Debug] [2026-12-9 11:56:26] progress bar is 60
+[Debug] [2026-12-9 11:56:26] progress bar is 65
+[Debug] [2026-12-9 11:56:26] progress bar is 70
+[Debug] [2026-12-9 11:56:26] progress bar is 75
+[Debug] [2026-12-9 11:56:26] progress bar is 80
+[Debug] [2026-12-9 11:56:26] progress bar is 85
+[Debug] [2026-12-9 11:56:27] progress bar is 90
+[Debug] [2026-12-9 11:56:27] progress bar is 95
+[Debug] [2026-12-9 11:56:27] progress bar is 100
+[Debug] [2026-12-9 11:56:27] the value in the status register is :1572000
+[Debug] [2026-12-9 11:56:27] cmd operation Program releases locker
+[Info] [2026-12-25 15:53:22] /***************************Start jtagserver***************************/
+[Info] [2026-12-25 15:53:22] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-25 15:53:22] Version: 146967
+[Debug] [2026-12-25 15:53:22] Add a new user_thread, socket descriptor is 1112 user_thread id is 0000000000001E80
+[Debug] [2026-12-25 15:53:22] After adding, map size is : 1
+[Debug] [2026-12-25 15:53:22] Add a new user_thread, socket descriptor is 1120 user_thread id is 0000000000001E80
+[Debug] [2026-12-25 15:53:22] After adding, map size is : 2
+[Debug] [2026-12-25 15:53:22] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-25 15:53:22] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-25 15:53:22] Remove the header data from the client, index : 0
+[Debug] [2026-12-25 15:53:22] _total_bytes_size : 160
+[Debug] [2026-12-25 15:53:22] Remove the header data from the client, index : 0
+[Debug] [2026-12-25 15:53:22] _total_bytes_size : 96
+[Debug] [2026-12-25 15:53:22] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-25 15:53:24] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-25 15:53:24] Remove the header data from the client, index : 0
+[Debug] [2026-12-25 15:53:24] _total_bytes_size : 101
+[Debug] [2026-12-25 15:53:24] cmd id :20001cmd name : Open config cable
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:26] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:27] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:28] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:28] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:28] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:28] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:28] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:29] cmd operation Open config cable releases locker
+[Debug] [2026-12-25 15:53:35] Remove the header data from the client, index : 0
+[Debug] [2026-12-25 15:53:35] _total_bytes_size : 65
+[Debug] [2026-12-25 15:53:35] cmd id :4e21cmd name : Open config cable
+[Debug] [2026-12-25 15:53:36] the idcode from the scanning is: 0x50602899
+[Debug] [2026-12-25 15:53:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:36] cmd operation Open config cable releases locker
+[Debug] [2026-12-25 15:53:40] Remove the header data from the client, index : 0
+[Debug] [2026-12-25 15:53:40] _total_bytes_size : 274
+[Debug] [2026-12-25 15:53:40] cmd id :4e22cmd name : Program
+[Debug] [2026-12-25 15:53:40] the idcode from the scanning is: 0x50602899
+[Debug] [2026-12-25 15:53:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-25 15:53:40] begin to read back config registerregAddr is 4
+[Debug] [2026-12-25 15:53:41] progress bar is 6
+[Debug] [2026-12-25 15:53:41] progress bar is 10
+[Debug] [2026-12-25 15:53:41] progress bar is 15
+[Debug] [2026-12-25 15:53:41] progress bar is 20
+[Debug] [2026-12-25 15:53:41] progress bar is 25
+[Debug] [2026-12-25 15:53:41] progress bar is 30
+[Debug] [2026-12-25 15:53:41] progress bar is 35
+[Debug] [2026-12-25 15:53:42] progress bar is 40
+[Debug] [2026-12-25 15:53:42] progress bar is 45
+[Debug] [2026-12-25 15:53:42] progress bar is 50
+[Debug] [2026-12-25 15:53:42] progress bar is 55
+[Debug] [2026-12-25 15:53:42] progress bar is 60
+[Debug] [2026-12-25 15:53:42] progress bar is 65
+[Debug] [2026-12-25 15:53:43] progress bar is 70
+[Debug] [2026-12-25 15:53:43] progress bar is 75
+[Debug] [2026-12-25 15:53:43] progress bar is 80
+[Debug] [2026-12-25 15:53:43] progress bar is 85
+[Debug] [2026-12-25 15:53:43] progress bar is 90
+[Debug] [2026-12-25 15:53:43] progress bar is 95
+[Debug] [2026-12-25 15:53:43] progress bar is 100
+[Debug] [2026-12-25 15:53:44] the value in the status register is :1572000
+[Debug] [2026-12-25 15:53:44] cmd operation Program releases locker
