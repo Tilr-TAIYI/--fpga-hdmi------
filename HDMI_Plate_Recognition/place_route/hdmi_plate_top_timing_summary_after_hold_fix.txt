@@ -1,0 +1,130 @@
+Design Summary : All Constraints Met.
+
+Setup Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      3.436       0.000              0            412
+ ddrphy_sysclk          ddrphy_sysclk                1.761       0.000              0          16070
+ phy_dq_sysclk_1        ddrphy_sysclk                2.867       0.000              0            260
+ phy_dq_sysclk_0        ddrphy_sysclk                4.072       0.000              0              1
+ ddrphy_sysclk          phy_dq_sysclk_0              1.294       0.000              0            196
+ ddrphy_sysclk          phy_dq_sysclk_1              1.291       0.000              0            420
+ pix_clk                pix_clk                      1.102       0.000              0          53705
+ clk_25M                clk_25M                     35.907       0.000              0            832
+ pixclk_in              pixclk_in                    8.970       0.000              0            203
+====================================================================================================
+
+Hold Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      0.201       0.000              0            412
+ ddrphy_sysclk          ddrphy_sysclk                0.145       0.000              0          16070
+ phy_dq_sysclk_1        ddrphy_sysclk                0.661       0.000              0            260
+ phy_dq_sysclk_0        ddrphy_sysclk                0.912       0.000              0              1
+ ddrphy_sysclk          phy_dq_sysclk_0              0.440       0.000              0            196
+ ddrphy_sysclk          phy_dq_sysclk_1              0.487       0.000              0            420
+ pix_clk                pix_clk                      0.327       0.000              0          53705
+ clk_25M                clk_25M                      0.167       0.000              0            832
+ pixclk_in              pixclk_in                    0.159       0.000              0            203
+====================================================================================================
+
+Recovery Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      4.694       0.000              0             97
+ ddrphy_sysclk          ddrphy_sysclk                2.760       0.000              0           3342
+ clk_25M                ddrphy_sysclk                5.857       0.000              0             20
+ pix_clk                pix_clk                      6.047       0.000              0           8674
+ clk_25M                clk_25M                     39.096       0.000              0              1
+ pixclk_in              pixclk_in                   11.241       0.000              0              4
+====================================================================================================
+
+Removal Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      0.488       0.000              0             97
+ ddrphy_sysclk          ddrphy_sysclk                0.314       0.000              0           3342
+ pix_clk                pix_clk                      0.369       0.000              0           8674
+ clk_25M                clk_25M                      0.551       0.000              0              1
+ pixclk_in              pixclk_in                    0.704       0.000              0              4
+====================================================================================================
+
+Minimum Pulse Width Summary(Slow Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Setup Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      5.200       0.000              0            412
+ ddrphy_sysclk          ddrphy_sysclk                4.026       0.000              0          16070
+ phy_dq_sysclk_1        ddrphy_sysclk                4.497       0.000              0            260
+ phy_dq_sysclk_0        ddrphy_sysclk                5.204       0.000              0              1
+ ddrphy_sysclk          phy_dq_sysclk_0              3.525       0.000              0            196
+ ddrphy_sysclk          phy_dq_sysclk_1              3.447       0.000              0            420
+ pix_clk                pix_clk                      5.165       0.000              0          53705
+ clk_25M                clk_25M                     37.624       0.000              0            832
+ pixclk_in              pixclk_in                   10.697       0.000              0            203
+====================================================================================================
+
+Hold Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      0.149       0.000              0            412
+ ddrphy_sysclk          ddrphy_sysclk                0.101       0.000              0          16070
+ phy_dq_sysclk_1        ddrphy_sysclk                0.180       0.000              0            260
+ phy_dq_sysclk_0        ddrphy_sysclk                0.309       0.000              0              1
+ ddrphy_sysclk          phy_dq_sysclk_0              0.104       0.000              0            196
+ ddrphy_sysclk          phy_dq_sysclk_1              0.100       0.000              0            420
+ pix_clk                pix_clk                      0.250       0.000              0          53705
+ clk_25M                clk_25M                      0.110       0.000              0            832
+ pixclk_in              pixclk_in                    0.116       0.000              0            203
+====================================================================================================
+
+Recovery Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      5.888       0.000              0             97
+ ddrphy_sysclk          ddrphy_sysclk                4.579       0.000              0           3342
+ clk_25M                ddrphy_sysclk                6.754       0.000              0             20
+ pix_clk                pix_clk                      8.449       0.000              0           8674
+ clk_25M                clk_25M                     39.552       0.000              0              1
+ pixclk_in              pixclk_in                   12.091       0.000              0              4
+====================================================================================================
+
+Removal Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ rst_clk                rst_clk                      0.343       0.000              0             97
+ ddrphy_sysclk          ddrphy_sysclk                0.215       0.000              0           3342
+ pix_clk                pix_clk                      0.258       0.000              0           8674
+ clk_25M                clk_25M                      0.378       0.000              0              1
+ pixclk_in              pixclk_in                    0.454       0.000              0              4
+====================================================================================================
+
+Minimum Pulse Width Summary(Fast Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
